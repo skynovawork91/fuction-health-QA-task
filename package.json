@@ -1,0 +1,19 @@
+{
+  "name": "functionhealth-ezra-booking-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Playwright E2E tests for Ezra booking flow (staging).",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.13.5",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.3"
+  }
+}
+
